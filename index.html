@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isadora Moura · Portfólio</title>
+<meta name="claude:search" content="Portfólio profissional de uma economista que trabalha com IA, automação e análise de dados. Mostra sete projetos com o método de recolha de dados, as ferramentas, excertos de código SQL, Python e TypeScript, e muitos gráficos de barras e de linhas. Parece um currículo online ou página pessoal de projetos de BI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#55606c,#a3adb8);--line:light-dark(#dfe3e8,#2a323b);--soft:light-dark(#f4f6f8,#171d23);--bar:light-dark(#2f5bd3,#7ea3ff);--y:light-dark(#7c3aed,#a78bfa);--yd:light-dark(#7c3aed,#b79cff);--yink:#ffffff;--navy:#1d2f7a;--red:light-dark(#b3261e,#ff8a80);--grn:light-dark(#1d6b45,#7fd6a6);--teal:light-dark(#8fb0f7,#3b5bb5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,4.5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(38px,6vw,58px);line-height:1.05;margin:0 0 12px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.1;margin:0 0 6px;font-weight:700;letter-spacing:-.01em}
+h3{font-size:18px;margin:0 0 8px;line-height:1.3}
+h4{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+a{color:inherit}
+.mute{color:var(--mute)}.small{font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{display:flex;gap:6px 20px;align-items:center;padding:10px max(5vw,16px);overflow-x:auto;white-space:nowrap;max-width:none}
+nav b{margin-right:auto}
+nav a{text-decoration:none;font-size:15px;color:var(--mute);padding:10px 0;flex:none}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.role{font-size:19px;color:var(--mute);margin-bottom:20px}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn.main{background:var(--ink);color:var(--bg)}
+.slab{background:var(--navy);color:#fff;border-radius:14px;padding:clamp(20px,3vw,32px)}
+.slab .big{font-size:clamp(46px,7vw,74px);font-weight:800;line-height:1}
+.slab p{margin:6px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.stats div{border-top:2px solid rgba(255,255,255,.55);padding-top:8px;font-size:13px;line-height:1.35}
+.stats b{display:block;font-size:clamp(22px,2.6vw,30px);line-height:1.1}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3vw,44px)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.5vw,32px)}
+.alt{background:var(--soft)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;border:1px solid currentColor;margin-left:8px;vertical-align:middle;white-space:nowrap}
+.tag.real{color:var(--grn)}.tag.demo{color:var(--mute)}
+.sector{color:var(--mute);margin:0 0 18px;font-size:15px}
+.chal{font-size:18px;max-width:none;margin-bottom:24px}
+ul{margin:0;padding-left:20px}li{margin-bottom:6px}
+.sub-h{font-size:22px;margin:44px 0 14px;padding-top:18px;border-top:1px solid var(--line)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:8px 0 28px}
+.kpi{border-top:2px solid var(--ink);padding-top:10px}
+.kpi b{display:block;font-size:clamp(24px,2.8vw,34px);line-height:1.1;font-weight:800}
+.kpi.hi b{background:var(--y);color:var(--yink);display:inline-block;padding:0 6px;border-radius:4px}
+.kpi span{font-size:14px;color:var(--mute);display:block}
+.chart{margin-bottom:8px}
+.chart h3{margin-bottom:2px}
+.chart .sub{font-size:14px;color:var(--mute);margin-bottom:12px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.6em;gap:10px;align-items:center;font-size:14px;margin-bottom:7px}
+.row .lab{text-align:right;color:var(--mute);line-height:1.25}
+.row .tr{height:18px}
+.row .f{height:100%;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.f.hi{background:var(--y)!important}.f.bad{background:var(--red)!important}
+.row .v{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.cols{display:flex;align-items:flex-end;gap:6px;height:190px;border-bottom:1px solid var(--line);padding-top:24px}
+.cols>div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:12px}
+.cols i{display:block;width:100%;max-width:52px;background:var(--bar);border-radius:4px 4px 0 0}
+.cols i.hi{background:var(--y)}
+.cols i.b2{background:var(--teal);margin-bottom:2px}.cols i.b2+i{border-radius:0}
+.cols em{font-style:normal;font-weight:600;margin-bottom:4px;white-space:nowrap}
+.xl{display:flex;gap:6px;font-size:12px;color:var(--mute);margin-top:6px}.xl span{flex:1;text-align:center;white-space:nowrap;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin-bottom:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+svg.ln{width:100%;height:230px;display:block;overflow:visible}
+svg.ln text{font:12px Manrope,sans-serif;fill:var(--mute)}
+svg.ln .lbl{fill:var(--ink);font-weight:700}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-size:13px;color:var(--mute);font-weight:600}
+tfoot td{font-weight:700;border-top:2px solid var(--ink)}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+.method{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:clamp(18px,2.5vw,28px);margin:8px 0 28px}
+.alt .method{background:var(--bg)}
+section:not(.alt) .method{background:var(--soft)}
+.method h3{margin-bottom:14px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps div{font-size:14px;line-height:1.45}
+.steps b{display:block;font-size:15px;margin-bottom:4px}
+.steps b::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--y);color:var(--yink);font-size:13px;margin-right:8px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tools span,.chips span{font-size:13px;padding:4px 10px;border-radius:6px;background:var(--soft);border:1px solid var(--line)}
+section:not(.alt) .method .tools span{background:var(--bg)}
+.find{border-left:4px solid var(--y);padding:4px 0 4px 18px;margin:8px 0 0}
+.find li{margin-bottom:10px}
+pre{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px;font-size:13px;line-height:1.5;overflow-x:auto;margin:0;tab-size:2}
+section:not(.alt) pre{background:var(--soft)}.alt pre{background:var(--bg)}
+.codeh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.codeh h3{margin:0}
+.copy{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px Manrope,sans-serif;cursor:pointer;flex:none}
+.arch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:18px 0 8px}
+.arch>div{padding:18px;border:1px solid var(--line);background:var(--bg);position:relative}
+.arch>div+div{border-left:0}
+.arch>div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);background:var(--y);color:var(--yink);width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-weight:800;z-index:1}
+.arch h4{margin-bottom:8px}
+.arch ul{font-size:14px;padding-left:18px}
+.idx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.idx a{display:block;text-decoration:none;border-top:2px solid var(--ink);padding-top:10px;min-height:44px}
+.idx b{display:block;font-size:16px}
+.idx span{font-size:13px;color:var(--mute);display:block;line-height:1.35}
+.cta{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;background:var(--y);color:var(--yink);font-weight:700;text-decoration:none;margin-top:6px}
+.dias{display:flex;gap:6px;flex-wrap:wrap}.dias button{min-height:44px;min-width:48px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px Manrope,sans-serif;cursor:pointer}.dias button[aria-selected=true]{background:var(--y);color:var(--yink);border-color:var(--y)}
+.it{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px}.it input{width:20px;height:20px;margin-top:2px;accent-color:#7c3aed;flex:none}.it.ok span{text-decoration:line-through;color:var(--mute)}
+.heat td,.heat th{text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}.heat td:first-child,.heat th:first-child{text-align:left}
+.pbar{height:8px;background:var(--line);border-radius:4px;margin-top:6px;overflow:hidden}.pbar i{display:block;height:100%;background:var(--y);width:0}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}.flow div{border-top:3px solid #a78bfa;padding-top:8px;font-size:15px;font-weight:700;line-height:1.3}.flow span{display:block;font-weight:400;opacity:.85;font-size:13px;margin-top:3px}
+@media(max-width:600px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.hero,.grid2,.grid3{grid-template-columns:minmax(0,1fr)}.idx,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.arch{grid-template-columns:minmax(0,1fr)}.arch>div+div{border-left:1px solid var(--line);border-top:0}.arch>div:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-12px;transform:translateX(-50%)}}
+@media(max-width:600px){.idx,.steps,.stats{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 4.2em}.cols em{font-size:10px}.xl{font-size:10px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<nav><div class="in">
+<b>Isadora Moura</b>
+<a href="#atendimento">Serviço ao Cliente</a>
+<a href="#economia">Economia</a>
+<a href="#hotel">Hotel</a>
+<a href="#saude">Checklist</a>
+<a href="#plataforma">Plataforma</a>
+<a href="#cafe">Café Rio Verde</a>
+<a href="#uditransito">Uditrânsito</a>
+<a href="#uaiso">Uai Sô</a>
+<a href="#contacto">Contacto</a>
+</div></nav>
+
+<header class="band"><div class="in hero">
+<div>
+<h1>Isadora Moura</h1>
+<div class="role">Economista · Análise de dados, BI e automação com IA · Lisboa</div>
+<p>Trabalhei quase 13 anos em finanças, controlo e auditoria. Desde 2022 faço a transição para a análise de dados e a IA. Em paralelo, desenvolvo a <b>Informar Dados</b>, uma plataforma de BI e automação para pequenas e médias empresas, construída com agentes de IA (Claude Code).</p>
+<p>A plataforma substitui folhas de cálculo e tarefas manuais por processos automáticos: lê extratos bancários, notas fiscais e boletos, organiza tudo numa base de dados e mostra os resultados em painéis. Está em produção e é usada todos os dias por clientes reais.</p>
+<div class="contact">
+<a class="btn main" href="https://www.linkedin.com/in/mouraisadora" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="#contacto">Contacto</a>
+</div>
+</div>
+<div class="slab">
+<div class="big" style="font-size:clamp(34px,4.6vw,50px);line-height:1.08">Do dado à decisão</div>
+<p style="opacity:.9;margin-top:10px">O mesmo caminho em todos os projetos, com clientes reais e com dados públicos.</p>
+<div class="flow">
+<div>Perceber<span>o processo e a decisão do gestor</span></div>
+<div>Recolher<span>extratos, PDFs, APIs e formulários</span></div>
+<div>Tratar<span>validar, deduplicar e categorizar</span></div>
+<div>Mostrar<span>painéis com a definição de cada número</span></div>
+</div>
+<div class="stats">
+<div><b>7</b>projetos documentados</div>
+<div><b>53</b>tabelas na base de dados da plataforma</div>
+<div><b>~100 mil</b>linhas de código TypeScript</div>
+</div>
+</div>
+</div></header>
+
+<section class="band alt" id="projetos"><div class="in">
+<h2>Sete projetos, o mesmo método</h2>
+<p class="mute">Em cada projeto mostro de onde vêm os dados, como são tratados, que ferramentas usei e o que o gestor consegue decidir com o resultado. Os projetos 5, 6 e 7 são apresentados com autorização dos respetivos clientes.</p>
+<div class="idx">
+<a href="#atendimento"><b>1. Serviço ao Cliente e Financeiro</b><span>Serviços financeiros · desistência, qualidade e cobrança, com SQL</span></a>
+<a href="#economia"><b>2. Pesquisa em economia brasileira</b><span>Python · séries do Banco Central e simulação de desigualdade</span></a>
+<a href="#hotel"><b>3. Hotel Estrela do Sul</b><span>Hotelaria · ocupação, mapa de quartos, RevPAR e financeiro, com SQL</span></a>
+<a href="#saude"><b>4. Checklist de treino e alimentação</b><span>Projeto pessoal · NotebookLM transforma documentos numa ferramenta diária</span></a>
+<a href="#cafe"><b>5. Café Rio Verde</b><span>Torrefação de café · produção, stock, vendedores, boletos e conciliação</span></a>
+<a href="#uditransito"><b>6. Uditrânsito</b><span>Clínica de exames · faturação por área, fecho mensal e categorização automática</span></a>
+<a href="#uaiso"><b>7. Uai Sô</b><span>Restauração · custo por produto, DRE e relógio de ponto em tablet</span></a>
+</div>
+<div class="grid2" style="margin-top:44px">
+<div>
+<h3>O que trago para uma equipa</h3>
+<ul>
+<li><b>Visão de negócio:</b> começo sempre pela decisão que o gestor precisa de tomar, não pela ferramenta.</li>
+<li><b>Rigor de auditoria:</b> confiro a origem dos números e reviso criticamente o que a IA produz antes de ir para produção.</li>
+<li><b>Automatização de tarefas financeiras e administrativas:</b> extratos, faturas, notas fiscais, fecho mensal e conciliação.</li>
+<li><b>Comunicação simples</b> com gestores e equipas não técnicas.</li>
+</ul>
+</div>
+<div>
+<h3>Tecnologias e ferramentas</h3>
+<div class="chips tools" id="tech"></div>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="atendimento"><div class="in">
+<h2>1. Serviço ao Cliente e Financeiro <span class="tag demo">Dados simulados</span></h2>
+<p class="sector">Caso prático com agente de IA · empresa fictícia de reparação de crédito · 2026</p>
+<p class="chal"><b>Desafio:</b> uma empresa com cerca de 3 900 clientes ativos tinha os dados de atendimento e os financeiros em sistemas separados. A gestão não conseguia responder a três perguntas: porque é que os clientes desistem, como está a qualidade do atendimento e como evolui a cobrança.</p>
+<div class="method">
+<h3>Como os dados foram criados e tratados</h3>
+<div class="steps">
+<div><b>Perguntas de negócio</b>Defini os indicadores e a fórmula de cada um: TMA, resolução ao 1.º contacto, CSAT, NPS, desistência, taxa de cobrança, vencido, tempo de liquidação.</div>
+<div><b>Dados simulados</b>Um script em JavaScript gera 12 meses de dados realistas e reproduzíveis (seed fixa), com tendências e um choque em agosto e setembro.</div>
+<div><b>SQL</b>Escrevi a consulta de cada métrica, com janelas de 60 dias e junções entre contactos, saídas, mensalidades e dívidas.</div>
+<div><b>Validação</b>Conferi os totais (contactos por canal = contactos do mês) e a coerência entre atendimento e financeiro. Exportei tudo para Excel e Google Sheets com fórmulas.</div>
+</div>
+<div class="tools"><span>Claude (agente de IA)</span><span>JavaScript</span><span>SQL</span><span>d3.js</span><span>JSON</span><span>Excel / Google Sheets</span></div>
+<p style="margin-top:14px"><a class="cta" href="https://claude.ai/artifact/4Y1B1noGQF7qAtGxLpAAuR" target="_blank" rel="noopener">Abrir o dashboard interativo</a></p>
+</div>
+<h3 class="sub-h">Indicadores de dezembro</h3>
+<div class="kpis" id="csKpi"></div>
+<div class="grid2">
+<div class="chart"><h3>A desistência caiu de 6,7% para 4,2% depois do alerta de risco</h3><div class="sub">Taxa de desistência mensal, %. A linha a tracejado marca a entrada do alerta, em outubro.</div><svg class="ln" id="lnDes"></svg></div>
+<div class="chart"><h3>Os contactos duplicaram até setembro e depois aliviaram</h3><div class="sub">Contactos recebidos por mês.</div><div class="cols" id="cont"></div><div class="xl" id="contX"></div></div>
+</div>
+<div class="grid2" style="margin-top:28px">
+<div class="chart"><h3>A qualidade caiu no pico de agosto e setembro e recuperou</h3><div class="sub">Resolução ao 1.º contacto, CSAT e SLA cumprido, %.</div><svg class="ln" id="lnQual"></svg></div>
+<div class="chart"><h3>O valor vencido caiu para metade desde setembro</h3><div class="sub">Valor em aberto no fim do mês, mil €.</div><svg class="ln" id="lnAberto"></svg></div>
+</div>
+<div class="grid2" style="margin-top:28px">
+<div class="chart"><h3>A receita cobrada cresceu todos os meses, exceto em agosto</h3><div class="sub">Receita cobrada por mês, mil €; por cima, a taxa de cobrança.</div><div class="cols" id="rec"></div><div class="xl" id="recX"></div></div>
+<div class="chart"><h3>As dívidas liquidadas quase duplicaram no ano</h3><div class="sub">Dívidas liquidadas por mês.</div><div class="cols" id="liq"></div><div class="xl" id="liqX"></div></div>
+</div>
+<div class="grid2" style="margin-top:28px">
+<div class="chart"><h3>Quem pede cancelamento quase sempre sai; a seguir vêm as dúvidas sobre o progresso</h3><div class="sub">Desistência nos 60 dias seguintes ao contacto, por motivo, dezembro.</div><div id="motivos"></div></div>
+<div class="chart"><h3>O email é o canal mais lento e o que menos resolve</h3><div class="sub">Desempenho por canal, dezembro.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Canal</th><th>Contactos</th><th>TMA (min)</th><th>Resolução 1.º contacto</th><th>CSAT</th></tr></thead><tbody id="canais"></tbody></table></div></div>
+</div>
+<h3 class="sub-h">Principais conclusões</h3>
+<ul class="find">
+<li><b>O alerta de clientes em risco funcionou:</b> depois de entrar em funcionamento, em outubro, a desistência caiu de 6,7% para 4,2% em três meses.</li>
+<li><b>A falta de informação faz perder clientes:</b> fora os pedidos de cancelamento, quem contacta com dúvidas sobre o progresso é quem mais desiste (9,8% em 60 dias). Uma comunicação proativa e automática sobre o progresso pode reduzir estes contactos e as desistências.</li>
+<li><b>Há trabalho para automatizar no email:</b> é o canal mais lento (22,5 min), com a menor resolução (54,3%) e a menor satisfação. A área de cliente (self-service) tem os melhores resultados (83,9% de resolução, 85% de CSAT).</li>
+</ul>
+<div class="grid2" style="margin-top:36px">
+<div>
+<div class="codeh"><h3>SQL: desistência nos 60 dias após o contacto</h3><button class="copy" type="button" data-c="c2">Copiar</button></div>
+<pre id="c2">SELECT ct.motivo,
+       COUNT(DISTINCT ct.cliente_id) AS clientes,
+       ROUND(100.0 * COUNT(DISTINCT s.cliente_id)
+             / COUNT(DISTINCT ct.cliente_id), 1) AS desistencia_60d_pct
+FROM contactos ct
+LEFT JOIN saidas s
+       ON s.cliente_id = ct.cliente_id
+      AND s.data_saida BETWEEN ct.data AND ct.data + INTERVAL '60 days'
+GROUP BY ct.motivo
+ORDER BY desistencia_60d_pct DESC;</pre>
+</div>
+<div>
+<div class="codeh"><h3>SQL: taxa de cobrança e valor vencido por mês</h3><button class="copy" type="button" data-c="c3">Copiar</button></div>
+<pre id="c3">-- Taxa de cobrança e valor vencido por mês
+SELECT DATE_TRUNC('month', vencimento) AS mes,
+       SUM(valor) AS faturado,
+       SUM(valor) FILTER (WHERE pago_em IS NOT NULL) AS cobrado,
+       ROUND(100.0 * SUM(valor) FILTER (WHERE pago_em IS NOT NULL)
+             / SUM(valor), 1) AS taxa_cobranca_pct,
+       SUM(valor) FILTER (WHERE pago_em IS NULL
+                          AND vencimento &lt; CURRENT_DATE) AS vencido
+FROM mensalidades
+GROUP BY 1
+ORDER BY 1;</pre>
+</div>
+</div>
+<div style="margin-top:28px">
+<div class="codeh"><h3>SQL: dívidas liquidadas, descontos e tempo médio de liquidação</h3><button class="copy" type="button" data-c="c6">Copiar</button></div>
+<pre id="c6">-- Tempo contado desde a primeira mensalidade paga pelo cliente
+SELECT DATE_TRUNC('month', d.data_liquidacao) AS mes,
+       COUNT(*) AS dividas_liquidadas,
+       SUM(d.valor_original - d.valor_pago) AS descontos,
+       ROUND(100.0 * SUM(d.valor_original - d.valor_pago)
+             / SUM(d.valor_original), 1) AS desconto_medio_pct,
+       ROUND(AVG((d.data_liquidacao - p.primeiro_pagamento) / 30.0), 1) AS tempo_medio_meses
+FROM dividas d
+JOIN (SELECT cliente_id, MIN(pago_em) AS primeiro_pagamento
+      FROM mensalidades
+      GROUP BY cliente_id) p ON p.cliente_id = d.cliente_id
+WHERE d.data_liquidacao IS NOT NULL
+GROUP BY 1
+ORDER BY 1;</pre>
+<p class="note">As consultas estão escritas em SQL padrão (PostgreSQL) e documentadas no próprio dashboard, ao lado da definição de cada indicador.</p>
+</div>
+</div></section>
+
+<section class="band alt" id="economia"><div class="in">
+<h2>2. Pesquisa em economia brasileira <span class="tag demo">Projeto pessoal</span></h2>
+<p class="sector">Python · Google Colab · API do Banco Central · NotebookLM</p>
+<p class="chal"><b>Pergunta:</b> como os juros, a inflação e o câmbio evoluíram nos últimos anos, e quanto custa reduzir a pobreza com transferências focalizadas?</p>
+<div class="method">
+<h3>Como os dados foram recolhidos e tratados</h3>
+<div class="steps">
+<div><b>Recolha pela API</b>O código Python vai buscar à API SGS do Banco Central as séries da Selic (código 432), do IPCA (433) e do dólar (1).</div>
+<div><b>Tratamento</b>Com pandas, converte datas e valores, passa as séries diárias para mensais (Selic no fim do mês, dólar em média) e junta tudo numa tabela.</div>
+<div><b>Simulação</b>Gera 10 000 famílias com renda log-normal (seed 42), paga R$ 300 a quem ganha menos de R$ 600 e mede pobreza, Gini, Theil e Atkinson.</div>
+<div><b>Pesquisa com IA</b>Organizei 23 fontes no NotebookLM (notícias, textos de André Lara Resende, dados do BCB) para estudar o arcabouço fiscal, a dívida pública e o efeito na bolsa e no câmbio.</div>
+</div>
+<div class="tools"><span>Python</span><span>pandas</span><span>NumPy</span><span>matplotlib</span><span>requests</span><span>API SGS do Banco Central</span><span>Google Colab</span><span>NotebookLM</span></div>
+</div>
+<h3 class="sub-h">Juros, inflação e câmbio · janeiro de 2021 a dezembro de 2026</h3>
+<div class="kpis" id="bcbKpi"></div>
+<div class="grid3">
+<div class="chart"><h3>A Selic subiu de 2% para 15% e está em 13,75%</h3><div class="sub">Meta da Selic no fim de cada mês, % ao ano.</div><svg class="ln" id="lnSelic"></svg></div>
+<div class="chart"><h3>A inflação chegou a 12,1% em 2022 e está abaixo de 5%</h3><div class="sub">IPCA acumulado em 12 meses, %.</div><svg class="ln" id="lnIpca"></svg></div>
+<div class="chart"><h3>O dólar passou de R$ 6 no fim de 2024</h3><div class="sub">Dólar comercial, média mensal, R$.</div><svg class="ln" id="lnDol"></svg></div>
+</div>
+<p class="note">Fonte: Banco Central do Brasil, Sistema Gerenciador de Séries Temporais (SGS), séries 432, 13522 e 1, consultadas em 19/12/2026. O juro real é calculado como (1 + Selic) ÷ (1 + IPCA em 12 meses) − 1.</p>
+
+<h3 class="sub-h">Simulação de transferência de renda · dados simulados</h3>
+<div class="grid2">
+<div class="chart">
+<h3>Com R$ 201 000 por mês, a pobreza cai de 6,70% para 0,94%</h3>
+<div class="sub">Resultados da simulação, antes e depois do benefício. O custo cobre só as 670 famílias elegíveis.</div>
+<div class="legend"><span><i style="background:var(--bar)"></i>Antes</span><span><i style="background:var(--y)"></i>Depois</span></div>
+<div id="sim"></div>
+</div>
+<div class="chart">
+<h3>A curva de Lorenz mal se mexe: o programa reduz a pobreza, não a desigualdade</h3>
+<div class="sub">% da renda total recebida pelos x% mais pobres. Recalculada nesta página com os mesmos parâmetros (10 000 famílias, log-normal, benefício de R$ 300).</div>
+<div class="legend"><span><i style="background:var(--mute)"></i>Igualdade perfeita</span><span><i style="background:var(--bar)"></i>Antes</span><span><i style="background:var(--yd)"></i>Depois</span></div><svg class="ln" id="lnLorenz" style="height:280px"></svg>
+</div>
+</div>
+<div class="grid2" style="margin-top:32px">
+<div>
+<div class="codeh"><h3>Python: recolha das séries do Banco Central</h3><button class="copy" type="button" data-c="c4">Copiar</button></div>
+<pre id="c4">import requests
+import pandas as pd
+
+SERIES = {"Selic": 432, "IPCA": 433, "Dolar": 1}
+
+def get_sgs_series(codigo, data_inicial, data_final):
+    url = (f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados"
+           f"?formato=json&amp;dataInicial={data_inicial}&amp;dataFinal={data_final}")
+    response = requests.get(url, timeout=15)
+    df = pd.DataFrame(response.json())
+    df["data"] = pd.to_datetime(df["data"], format="%d/%m/%Y")
+    df["valor"] = pd.to_numeric(df["valor"], errors="coerce")
+    return df.set_index("data")["valor"]</pre>
+</div>
+<div>
+<div class="codeh"><h3>Python: índice de Gini pela curva de Lorenz</h3><button class="copy" type="button" data-c="c5">Copiar</button></div>
+<pre id="c5">import numpy as np
+
+def calcular_gini_e_lorenz(rendas):
+    rendas_ordenadas = np.sort(rendas)
+    n = len(rendas_ordenadas)
+    eixo_populacao = np.linspace(0, 1, n + 1)
+    renda_acumulada = np.cumsum(rendas_ordenadas)
+    eixo_renda = np.concatenate(([0], renda_acumulada / renda_acumulada[-1]))
+    area_lorenz = np.trapezoid(eixo_renda, eixo_populacao)
+    gini = 1.0 - 2.0 * area_lorenz
+    return gini, eixo_populacao, eixo_renda</pre>
+</div>
+</div>
+<p class="note">Excertos do código no Google Colab. Os números da simulação foram conferidos com as fórmulas teóricas da distribuição log-normal (Gini teórico ≈ 0,43; pobreza teórica ≈ 6,6%).</p>
+</div></section>
+
+<section class="band" id="hotel"><div class="in">
+<h2>3. Hotel Estrela do Sul <span class="tag demo">Demonstração · empresa fictícia</span></h2>
+<p class="sector">Hotelaria · 120 quartos · módulo de demonstração da plataforma Informar Dados</p>
+<p class="chal"><b>Pergunta do gestor:</b> que quartos e que dias da semana estão a deixar receita por vender, e quanto sobra no fim do mês?</p>
+<div class="method">
+<h3>Como os dados são recolhidos e tratados</h3>
+<div class="steps">
+<div><b>Reservas</b>Ao lançar a reserva, o sistema escolhe um quarto livre do tipo pedido, regista entrada, saída e número de diárias, e cria a receita prevista no financeiro.</div>
+<div><b>Ocupação</b>O mapa cruza reservas e quartos para os 14 dias seguintes e mostra cada quarto, livre ou ocupado, numa data escolhida.</div>
+<div><b>Financeiro</b>Cada lançamento tem categoria, plano de contas, centro de custo, vencimento e estado (pago ou pendente). Daqui saem o fluxo de caixa e a margem.</div>
+<div><b>Indicadores</b>Ocupação, diária média e RevPAR são calculados a partir das reservas, com a fórmula escrita ao lado de cada número.</div>
+</div>
+<div class="tools"><span>Next.js</span><span>TypeScript</span><span>Prisma ORM</span><span>SQL</span><span>Recharts</span><span>Dados fictícios</span></div>
+</div>
+
+<h3 class="sub-h">Ocupação · fotografia de 5/11/2026</h3>
+<div class="kpis">
+<div class="kpi hi"><b>74,2%</b><span>Taxa de ocupação · 89 de 120 quartos</span></div>
+<div class="kpi"><b>R$ 383,48</b><span>Diária média (ADR) = receita de diárias ÷ quartos ocupados</span></div>
+<div class="kpi"><b>R$ 284,42</b><span>RevPAR = receita de diárias ÷ quartos disponíveis</span></div>
+<div class="kpi"><b>31</b><span>Quartos livres para venda</span></div>
+</div>
+<div class="grid2">
+<div class="chart"><h3>As suítes são 21% dos quartos e metade da receita da noite</h3><div class="sub">Ocupação por tipo de quarto e diária de tabela.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Tipo</th><th>Ocupados</th><th>Ocupação</th><th>Diária</th><th>Receita da noite</th><th>% da receita</th></tr></thead><tbody id="hTipo"></tbody></table></div>
+<p class="small mute" style="margin-top:10px">Conferência: R$ 34 130 ÷ 89 quartos ocupados = R$ 383,48 de diária média; ÷ 120 quartos = R$ 284,42 de RevPAR.</p></div>
+<div class="chart"><h3>O fim de semana enche; de segunda a quarta fica perto de 70%</h3><div class="sub">Ocupação nos últimos 7 dias, em % (valores aproximados, lidos do gráfico do painel), com entradas e saídas de hóspedes.</div>
+<div class="cols" id="h7"></div><div class="xl" id="h7X"></div>
+<div class="scroll" style="margin-top:12px"><table class="stack"><thead><tr><th></th><th>Sex</th><th>Sáb</th><th>Dom</th><th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th></tr></thead><tbody>
+<tr><td>Entradas</td><td>12</td><td>10</td><td>12</td><td>3</td><td>5</td><td>12</td><td>5</td></tr>
+<tr><td>Saídas</td><td>3</td><td>12</td><td>10</td><td>3</td><td>8</td><td>5</td><td>9</td></tr></tbody></table></div></div>
+</div>
+
+<div class="chart" style="margin-top:28px"><h3>Mapa de ocupação: os próximos dias ficam entre 63% e 73%</h3><div class="sub">Quartos ocupados por tipo e por dia, de 5 a 15 de novembro. Quanto mais escura a célula, mais cheio está o tipo. Média dos 14 dias: 68%; dia mais cheio: 74% (quarta, 18/11); mais vazio: 63% (quinta, 12/11).</div>
+<div class="scroll"><table class="stack heat"><thead><tr id="hMapH"></tr></thead><tbody id="hMap"></tbody></table></div></div>
+
+<h3 class="sub-h">Financeiro · junho a novembro de 2026</h3>
+<div class="kpis">
+<div class="kpi"><b>R$ 1 982 053</b><span>Receitas pagas · cerca de R$ 330 mil por mês</span></div>
+<div class="kpi"><b>R$ 1 228 872</b><span>Despesas pagas · cerca de R$ 205 mil por mês</span></div>
+<div class="kpi hi"><b>R$ 753 181</b><span>Resultado · margem operacional de 38,0%</span></div>
+<div class="kpi"><b>R$ 892 717</b><span>Saldo projetado = resultado + R$ 237 846 a receber − R$ 98 310 a pagar</span></div>
+</div>
+<div class="grid2">
+<div class="chart"><h3>A hospedagem traz 62% da receita</h3><div class="sub">Receita estimada por setor no painel, total de R$ 1 023 900.</div><div id="setor"></div></div>
+<div class="chart"><h3>Folha de pagamento e fornecedores são quase metade das despesas</h3><div class="sub">% das despesas operacionais, por categoria.</div><div id="hDesp"></div></div>
+</div>
+
+<div class="grid2" style="margin-top:28px">
+<div>
+<div class="codeh"><h3>SQL: ocupação, diária média e RevPAR numa data</h3><button class="copy" type="button" data-c="c7">Copiar</button></div>
+<pre id="c7">-- Lógica dos indicadores, em SQL padrão (PostgreSQL)
+WITH noite AS (
+  SELECT q.tipo,
+         COUNT(*)                         AS quartos,
+         COUNT(r.id)                      AS ocupados,
+         COALESCE(SUM(r.valor_diaria), 0) AS receita
+  FROM quartos q
+  LEFT JOIN reservas r
+         ON r.quarto_id = q.id
+        AND r.status IN ('confirmada', 'checkin')
+        AND DATE '2026-11-05' >= r.entrada
+        AND DATE '2026-11-05' &lt;  r.saida
+  GROUP BY q.tipo
+)
+SELECT ROUND(100.0 * SUM(ocupados) / SUM(quartos), 1) AS ocupacao_pct,
+       ROUND(SUM(receita) / NULLIF(SUM(ocupados), 0), 2) AS diaria_media,
+       ROUND(SUM(receita) / SUM(quartos), 2)          AS revpar
+FROM noite;</pre>
+</div>
+<div>
+<h3>Principais conclusões</h3>
+<ul class="find">
+<li><b>As suítes sustentam a receita:</b> com 25 dos 120 quartos, geram 51% da receita da noite e estão a 80–90% de ocupação. Há espaço para subir a tarifa.</li>
+<li><b>Os apartamentos têm 26 quartos vazios</b> (14 Standard e 12 Económico). É aqui que está a receita por vender.</li>
+<li><b>Os dias úteis precisam de outra estratégia:</b> a ocupação passa de cerca de 96% na sexta para perto de 70% na segunda e na terça. Pacotes para empresas e eventos a meio da semana são o caminho natural.</li>
+<li><b>O negócio é rentável e previsível:</b> margem de 38% e receita estável, de cerca de R$ 330 mil por mês, nos seis meses.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="band alt" id="saude"><div class="in">
+<h2>4. Checklist de treino e alimentação <span class="tag demo">Projeto pessoal</span></h2>
+<p class="sector">NotebookLM (Gemini) · documentos em PDF → ferramenta interativa para o telemóvel</p>
+<p class="chal"><b>Pergunta:</b> como transformar documentos soltos (análises, plano alimentar, lista de porções) numa ferramenta que se usa todos os dias, no Brasil e depois da mudança para Lisboa?</p>
+<div class="method">
+<h3>Como foi feito</h3>
+<div class="steps">
+<div><b>Fontes</b>Juntei 4 fontes num notebook: o plano alimentar da nutricionista, a lista de porções de frutas, análises clínicas e as conversas de planeamento.</div>
+<div><b>Perguntas</b>Pedi ao NotebookLM a rotina semanal de treinos, a adaptação do plano à comida portuguesa e a lista de compras para os supermercados de Lisboa.</div>
+<div><b>Materiais</b>Gerei 4 materiais a partir das mesmas fontes: a imagem da rotina de treinos, a estratégia alimentar em Lisboa, a lista de compras em PDF e o checklist interativo.</div>
+<div><b>Uso diário</b>O checklist abre no telemóvel como uma app. Cada refeição, treino e copo de água é marcado, e o progresso do dia e da semana atualiza sozinho.</div>
+</div>
+<div class="tools"><span>NotebookLM</span><span>Gemini</span><span>Fontes em PDF</span><span>HTML interativo</span><span>Atalho no telemóvel</span></div>
+</div>
+<div class="grid2">
+<div><h3>O que o checklist faz</h3><ul>
+<li><b>Dois modos:</b> Brasil (casa e restaurante) e Lisboa, com os alimentos trocados pelos equivalentes portugueses</li>
+<li><b>Progresso do dia e da semana:</b> sessões de treino feitas, refeições completas e dias com a meta de água cumprida</li>
+<li><b>Hidratação:</b> botões de +250 ml e −250 ml, com a meta diária e quanto falta</li>
+<li><b>Agenda semanal:</b> treino de cada dia e a percentagem concluída</li>
+<li><b>Plano alimentar do dia</b> com a porção exata de cada item e substituições equivalentes</li>
+<li><b>Guia de frutas</b> com pesquisa e filtros, e dicas para restaurantes e marmitas</li>
+<li>Botões para exportar o resumo e recomeçar o dia ou a semana</li>
+</ul>
+<p class="note">O que mostra a competência: transformar documentos não estruturados numa ferramenta de acompanhamento com indicadores, a mesma lógica dos painéis dos outros projetos.</p></div>
+<div class="method" style="margin:0">
+<h3>Experimente: versão de demonstração</h3>
+<p class="small mute">Recriada nesta página com a rotina de treinos, sem dados de saúde. As marcações ficam guardadas só no seu navegador.</p>
+<div class="dias" id="dias" role="tablist"></div>
+<h4 id="diaT" style="margin-top:14px"></h4>
+<div id="itens"></div>
+<div class="grid2" style="gap:16px;margin-top:14px">
+<div><div class="small mute">Dia</div><b id="pDia" style="font-size:28px"></b><div class="pbar"><i id="bDia"></i></div></div>
+<div><div class="small mute">Semana</div><b id="pSem" style="font-size:28px"></b><div class="pbar"><i id="bSem"></i></div></div>
+</div>
+<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px">
+<span class="small mute">Água</span><b id="agua" style="font-size:22px;min-width:4.5em"></b>
+<button class="copy dbtn" type="button" id="aMenos">−250 ml</button><button class="copy dbtn" type="button" id="aMais" style="background:var(--ink);color:var(--bg)">+250 ml</button>
+<button class="copy dbtn" type="button" id="zerar">Zerar semana</button>
+</div>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="plataforma"><div class="in">
+<h2>Como a plataforma Informar Dados funciona</h2>
+<p class="sector">A base técnica do hotel (projeto 3) e dos clientes reais (projetos 5 a 7)</p>
+<p class="chal">Cada cliente tem o seu módulo, com regras de negócio e painéis próprios, mas todos partilham o mesmo caminho dos dados: <b>recolher → validar e tratar → guardar → mostrar</b>.</p>
+<div class="arch">
+<div><h4>1. Recolha</h4><ul><li>Extratos bancários em OFX</li><li>Notas fiscais e boletos em PDF</li><li>Folhas de cálculo Excel</li><li>Formulários da aplicação (produção, vendas, reservas)</li><li>Aplicação de campo com GPS e tablet de ponto</li></ul></div>
+<div><h4>2. Validação e tratamento</h4><ul><li>Validação de cada campo (Zod)</li><li>Deteção de duplicados pelo identificador da transação</li><li>Categorização automática com base no histórico</li><li>Simulação antes de gravar, para conferência</li></ul></div>
+<div><h4>3. Base de dados</h4><ul><li>Base relacional com 53 tabelas</li><li>Acesso com Prisma ORM e consultas SQL</li><li>Perfis de acesso por utilizador</li><li>Importação de backups e de dados antigos</li></ul></div>
+<div><h4>4. Painéis e relatórios</h4><ul><li>Dashboards em React com gráficos Recharts</li><li>DRE, fluxo de caixa e fecho mensal</li><li>Relatórios gerados em PDF e Excel</li><li>Indicadores com a definição escrita ao lado</li></ul></div>
+</div>
+<div class="tools"><span>Next.js 14</span><span>React 18</span><span>TypeScript</span><span>Prisma ORM</span><span>SQL</span><span>Zod</span><span>Recharts</span><span>pdf-parse (leitura de PDF)</span><span>SheetJS (Excel)</span><span>Docker</span><span>Nginx</span><span>Linux / SSH</span><span>Cloudflare (DNS e HTTPS)</span><span>GitHub</span><span>Claude Code</span></div>
+<p class="note">Como usei a IA: descrevo o processo do cliente e as regras de negócio; o agente (Claude Code) escreve o código; eu reviso, testo com dados reais e confirmo os números com o cliente antes de pôr em produção.</p>
+</div></section>
+
+<section class="band alt" id="cafe"><div class="in">
+<h2>5. Café Rio Verde <span class="tag real">Cliente ativo · em produção</span></h2>
+<p class="sector">Indústria de torrefação e empacotamento de café · Brasil</p>
+<p class="chal"><b>Desafio:</b> a produção, o stock, o trabalho dos vendedores de rua e o financeiro eram controlados em folhas de cálculo e papel separados. Não se sabia ao certo quanto café estava com cada vendedor nem qual era o resultado real do período.</p>
+<div class="method">
+<h3>Como os dados são recolhidos e tratados</h3>
+<div class="steps">
+<div><b>Produção</b>Cada entrada de café cru, torra (peso antes e depois) e empacotamento é lançada na aplicação no próprio dia. A perda da torra é calculada automaticamente.</div>
+<div><b>Vendedores</b>Saídas, devoluções e acertos ficam ligados a cada vendedor. A aplicação de campo regista as visitas com check-in por GPS.</div>
+<div><b>Banco e notas fiscais</b>O extrato bancário entra em OFX e as notas fiscais em PDF. O sistema lê os ficheiros, evita duplicados e sugere a categoria.</div>
+<div><b>Boletos</b>Os créditos do extrato são cruzados com os boletos em aberto para dar baixa automática, com nível de confiança.</div>
+</div>
+<div class="tools"><span>Next.js</span><span>TypeScript</span><span>Prisma ORM</span><span>Leitura de OFX</span><span>pdf-parse</span><span>SheetJS</span><span>Geolocalização</span></div>
+</div>
+<div class="grid2">
+<div><h3>O que construí</h3><ul>
+<li>Fluxo de produção completo: entrada de café cru, torrefação diária (com perdas), empacotamento por marca e stock</li>
+<li>Saídas para vendedores, devoluções e acerto de vendas, com o saldo de cada vendedor</li>
+<li>Aplicação de campo para vendedores, com check-in por GPS e conferência das visitas</li>
+<li>Consignação num supermercado e financeiro completo: contas a pagar e a receber, boletos, fluxo de caixa, DRE e conciliação bancária</li>
+<li>Relatórios de produção, vendas, saídas, pendências e financeiro</li>
+</ul></div>
+<div><h3>Automações</h3><ul>
+<li><b>Leitura automática de notas fiscais em PDF:</b> o sistema extrai os itens e a natureza da nota para conferência antes de gravar</li>
+<li><b>Importação de extratos (OFX)</b> que não duplica lançamentos ao reimportar o mesmo ficheiro</li>
+<li><b>Categorização automática</b> a partir do histórico do mesmo fornecedor, só quando esse histórico é inequívoco</li>
+<li><b>Baixa automática de boletos:</b> procura o boleto com o mesmo valor ou a combinação exata de vários boletos que soma o valor creditado</li>
+<li>Borderô e relatórios gerados em PDF e Excel</li>
+</ul></div>
+</div>
+<h3 class="sub-h">Visão geral · posição em 14/12/2026, movimento de 1 a 14 de dezembro</h3>
+<div class="kpis" id="cafeKpi"></div>
+<div class="grid2">
+<div class="chart">
+<h3>Cerca de 15 toneladas de café cru torradas por mês, três quartos Arábica</h3>
+<div class="sub">Café cru torrado por mês e por tipo, em toneladas. *Dezembro até dia 14. Dados reais do cliente.</div>
+<div class="legend"><span><i style="background:var(--bar)"></i>Arábica</span><span><i style="background:var(--teal)"></i>Conilon</span></div>
+<div class="cols" id="cru"></div><div class="xl" id="cruX"></div>
+</div>
+<div class="chart">
+<h3>A perda na torra subiu de 21,7% para 24,4%</h3>
+<div class="sub">Peso que o café perde na torra, em % do café cru. Um aumento da perda é um alerta de processo a acompanhar.</div>
+<div class="cols" id="perda"></div><div class="xl" id="perdaX"></div>
+</div>
+</div>
+<div class="chart" style="margin-top:28px">
+<h3>Relatório de torrefação</h3>
+<div class="sub">Dados reais do cliente, junho a dezembro de 2026. Perda = 1 − peso após torra ÷ café cru.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Mês</th><th>Torras</th><th>Café cru (kg)</th><th>Arábica (kg)</th><th>Conilon (kg)</th><th>Após torra (kg)</th><th>Perda</th></tr></thead><tbody id="torra"></tbody>
+<tfoot><tr><td>Total</td><td>104</td><td>99&nbsp;475</td><td>76&nbsp;816</td><td>22&nbsp;539</td><td>76&nbsp;921</td><td>22,7%</td></tr></tfoot></table></div>
+<p class="note">*Dezembro até dia 14. Em junho, 120 kg de café bica completam o total.</p>
+</div>
+<div class="grid2" style="margin-top:32px">
+<div>
+<div class="codeh"><h3>Excerto do código: importar o extrato sem duplicar</h3><button class="copy" type="button" data-c="c1">Copiar</button></div>
+<pre id="c1">// FITIDs já importados nessa conta (para não duplicar).
+const jaImportados = await prisma.crvLancamento.findMany({
+  where: { contaBancariaId, extratoFitid: { not: null } },
+  select: { extratoFitid: true },
+});
+const existentes = new Set(jaImportados.map((l) =&gt; l.extratoFitid));
+
+for (const t of transacoes) {
+  // Pula duplicados (já no banco ou repetidos no próprio lote).
+  if (existentes.has(t.fitid) || vistos.has(t.fitid)) { ignorados++; continue; }
+  vistos.add(t.fitid);
+  // Categoria do mesmo fornecedor, se o histórico for inequívoco.
+  const sug = sugerirCategoria(historico, tipo, descricao);
+  aCriar.push({ ...t, categoria: sug.situacao === "sugerida" ? sug.sugestao.categoria : "" });
+}
+await prisma.crvLancamento.createMany({ data: aCriar });</pre>
+<p class="note">TypeScript com Prisma, da rota de importação de extratos da plataforma (excerto simplificado).</p>
+</div>
+<div>
+<h3>Regras da baixa automática de boletos</h3>
+<p class="small">Cada crédito do extrato bancário é comparado com os boletos em aberto. O sistema propõe, e a pessoa responsável confirma.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Situação</th><th>Proposta</th><th>Confiança</th></tr></thead><tbody>
+<tr><td>Mesmo valor e o nome do cliente aparece no extrato</td><td>1 boleto</td><td>Alta</td></tr>
+<tr><td>Mesmo valor, boleto único, vencimento a até 5 dias</td><td>1 boleto</td><td>Alta</td></tr>
+<tr><td>Mesmo valor, mas há outros boletos iguais</td><td>1 boleto</td><td>Média</td></tr>
+<tr><td>Crédito de cobrança = soma exata de boletos vencidos até 3 dias antes (até 15 boletos)</td><td>Vários boletos</td><td>Alta</td></tr>
+<tr><td>Soma exata com boletos vencidos até 6 dias antes</td><td>Vários boletos</td><td>Média</td></tr>
+</tbody></table></div>
+<p class="note">A soma de vários boletos só é procurada em créditos com cara de liquidação de cobrança: com muitos boletos, qualquer transferência poderia "fechar" por acaso.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="uditransito"><div class="in">
+<h2>6. Uditrânsito <span class="tag real">Cliente ativo · em produção</span></h2>
+<p class="sector">Clínica de exames para carta de condução (medicina e psicologia) · Brasil</p>
+<p class="chal"><b>Desafio:</b> a clínica tem duas áreas e várias sócias. O fecho mensal, com a divisão de resultados e os adiantamentos, era feito à mão, e o extrato bancário era classificado linha a linha.</p>
+<div class="method">
+<h3>Como os dados são recolhidos e tratados</h3>
+<div class="steps">
+<div><b>Atendimentos</b>Cada exame é lançado com a área, o profissional, o tipo de exame e o valor. É daqui que saem a faturação e o ticket médio.</div>
+<div><b>Despesas</b>Cada despesa tem classificação, centro de custo e fornecedor. As despesas comuns são rateadas entre as duas áreas.</div>
+<div><b>Extrato bancário</b>O extrato é importado e cada linha recebe uma sugestão de categoria com nível de confiança, aprendida com o histórico.</div>
+<div><b>Fecho mensal</b>A plataforma cruza faturação, despesas e adiantamentos e calcula a retirada de cada área. O relatório sai pronto.</div>
+</div>
+<div class="tools"><span>Next.js</span><span>TypeScript</span><span>Prisma ORM</span><span>Recharts</span><span>Similaridade de texto (Jaccard)</span><span>Perfis de acesso</span></div>
+</div>
+<div class="grid2">
+<div><h3>O que construí</h3><ul>
+<li>Dashboard de atendimentos e faturação por área (Medicina e Psicologia) e por profissional, com a evolução mensal</li>
+<li>Dashboard de resultado para o fecho mensal, com a distribuição de resultados às sócias e o desconto dos adiantamentos</li>
+<li>Contas a receber, caixa, despesas por centro de custo e fornecedor, e conciliação bancária</li>
+<li>Perfis de acesso: cada utilizador vê apenas o que lhe compete</li>
+</ul></div>
+<div><h3>Como funciona a sugestão de categoria</h3><ul>
+<li>A descrição de cada linha do extrato é normalizada (minúsculas, sem acentos) e partida em palavras</li>
+<li>Se a mesma descrição já foi classificada antes e sempre da mesma forma: <b>confiança alta</b></li>
+<li>Se não, procura a descrição mais parecida pela semelhança de palavras (índice de Jaccard): acima de 0,8 é <b>média</b>, abaixo é <b>baixa</b></li>
+<li>Cada sugestão mostra em quantos lançamentos se baseou e um exemplo, para a pessoa conferir</li>
+</ul></div>
+</div>
+<h3 class="sub-h">Ano de 2026 · 1 de janeiro a 2 de dezembro · dados reais do cliente</h3>
+<div class="kpis">
+<div class="kpi hi"><b>R$ 159</b><span>Ticket médio por exame</span></div>
+<div class="kpi"><b>57% / 43%</b><span>Medicina / Psicologia na faturação</span></div>
+<div class="kpi"><b>54,2%</b><span>Margem do ano (resultado ÷ faturação)</span></div>
+</div>
+<div class="grid2">
+<div class="chart">
+<h3>A faturação subiu de R$ 36 mil em janeiro para o pico de R$ 85 mil em julho</h3>
+<div class="sub">Faturação mensal, em mil R$.</div>
+<div class="cols" id="udFat"></div><div class="xl" id="udFatX"></div>
+</div>
+<div class="chart">
+<h3>O número de exames caiu desde março, mas o valor por exame subiu</h3>
+<div class="sub">Exames realizados por mês, Medicina e Psicologia somadas.</div>
+<div class="cols" id="udEx"></div><div class="xl" id="udExX"></div>
+</div>
+</div>
+<div class="grid2" style="margin-top:28px">
+<div class="chart"><h3>Renovações são o principal tipo de exame</h3><div class="sub">Candidatos por tipo de exame no ano.</div><div id="exames"></div></div>
+<div class="chart"><h3>Os impostos são quase metade das despesas</h3><div class="sub">Despesas por conta, em % do total do ano.</div><div id="udDesp"></div>
+<p class="note">O painel de resultado distribui as despesas comuns entre as áreas pelo critério definido com as sócias.</p></div>
+</div>
+</div></section>
+
+<section class="band alt" id="uaiso"><div class="in">
+<h2>7. Uai Sô <span class="tag real">Cliente ativo · em produção</span></h2>
+<p class="sector">Restauração · loja de pão de queijo · Brasil</p>
+<p class="chal"><b>Desafio:</b> uma loja pequena, com produção própria e equipa por turnos, sem visão da margem por produto e com o ponto e as escalas das funcionárias controlados em papel.</p>
+<div class="method">
+<h3>Como os dados são recolhidos e tratados</h3>
+<div class="steps">
+<div><b>Fichas técnicas</b>Cada produto tem a sua receita com as quantidades de matéria-prima. Com o preço de compra, o sistema calcula o custo unitário.</div>
+<div><b>Produção e vendas</b>As ordens de produção baixam o stock de insumos; as vendas do PDV dão a receita e as formas de pagamento.</div>
+<div><b>Ponto em tablet</b>Cada funcionária marca o ponto com o seu PIN. A hora vem do servidor, e a folha de ponto é comparada com a escala.</div>
+<div><b>Banco</b>O extrato bancário é importado para o financeiro, e as despesas são classificadas por categoria e subcategoria.</div>
+</div>
+<div class="tools"><span>Next.js</span><span>TypeScript</span><span>Prisma ORM</span><span>PIN protegido com hash scrypt</span><span>Importação de extrato</span><span>Excel</span></div>
+</div>
+<div class="grid2">
+<div><h3>O que construí</h3><ul>
+<li>Matéria-prima e fichas técnicas (custo de cada produto), ordens de produção e vendas/PDV</li>
+<li>Painel mensal com DRE, margem, distribuição das vendas e formas de pagamento</li>
+<li>Financeiro com receitas, despesas e contas pendentes</li>
+<li>Departamento pessoal: cadastro, escalas e horários, folha de ponto e cálculo do 13.º salário</li>
+</ul></div>
+<div><h3>Automações</h3><ul>
+<li><b>Relógio de ponto num tablet da loja,</b> com PIN para cada funcionária. Os PIN ficam guardados de forma encriptada, há bloqueio após tentativas erradas e a hora vem sempre do servidor</li>
+<li>A folha de ponto é calculada automaticamente a partir da escala</li>
+<li>O CMV da DRE usa o custo da ficha técnica de cada produto vendido</li>
+<li>Alerta de stock crítico de insumos</li>
+</ul></div>
+</div>
+<div class="grid2" style="margin-top:28px">
+<div class="chart"><h3>Despesas variáveis são a maior fatia das despesas</h3><div class="sub">% do total de despesas, novembro de 2026. Dados reais do cliente.</div><div id="desp"></div></div>
+<div class="chart"><h3>Queijo e fécula são 37% do custo de insumos</h3><div class="sub">% do total gasto em insumos, novembro de 2026.</div><div id="insumos"></div></div>
+</div>
+<p class="note">Valores em reais omitidos por confidencialidade.</p>
+</div></section>
+
+<footer class="band" id="contacto"><div class="in grid2">
+<div>
+<h2>Vamos conversar</h2>
+<p>Procuro funções em análise de dados, BI e automação, em Lisboa ou remoto.</p>
+<div class="contact">
+<a class="btn main" href="https://www.linkedin.com/in/mouraisadora" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="mailto:isadorafmoura@gmail.com">Enviar email</a>
+</div>
+</div>
+<div>
+<p><b>Email:</b> isadorafmoura@gmail.com<br><b>Telefone:</b> +351 913 634 209<br><b>LinkedIn:</b> linkedin.com/in/mouraisadora</p>
+<p class="note">Os sistemas e dados dos clientes reais (Café Rio Verde, Uditrânsito e Uai Sô) são apresentados com autorização dos próprios clientes, para fins de demonstração. O Hotel Estrela do Sul e o caso de Serviço ao Cliente usam dados fictícios. As séries económicas são dados públicos do Banco Central do Brasil.</p>
+</div>
+</div></footer>
+
+<script>
+const CS={"mes":["2026-01","2026-02","2026-03","2026-04","2026-05","2026-06","2026-07","2026-08","2026-09","2026-10","2026-11","2026-12"],"contactos":[2545,2654,2961,3205,3470,3797,4319,5024,5352,4712,4414,4359],"desist":[3.8,3.6,4,4,4.4,4.5,5,6.8,6.7,5.5,4.8,4.2],"fcr":[74.9,74.5,71.7,72.2,70.9,70,67.4,61.3,60.3,65.3,69.7,72.5],"csat":[86,86.5,84.5,84.1,83.8,81.6,79.3,75.2,73.9,79.5,83,84.3],"sla":[92.6,92.9,91.1,91.1,88.5,86.5,84,76.5,74.3,82.7,86.2,89.1],"nps":[39,40,36,36,32,29,25,17,15,24,32,34],"tma":[6.4,6.1,6.3,6.4,7,7.4,7.5,9.2,9.5,8.1,7.2,6.5],"receita":[110897,118306,125412,132265,138155,145562,148199,145962,147823,156641,165461,174839],"cob":[94.3,93.8,92.8,92.6,91.9,91.8,89.8,85.5,85.1,88.7,90.7,92.2],"venc":[27756,30139,37017,38103,43980,55049,64826,91353,103137,74930,60831,54014],"aven":[119361,128744,136926,146831,152227,161089,166882,173610,178866,180967,186337,192249],"emdia":[2135,2291,2422,2565,2669,2775,2824,2819,2832,3015,3196,3381],"atraso":[265,283,336,350,399,461,544,665,713,589,527,489],"liq":[129,143,142,158,173,171,184,168,171,196,218,239],"desc":[43.4,42.7,42.7,44.3,44.3,42.6,42,41.6,40.7,43.8,45,46.5],"tempo":[9.5,9.1,9.5,9,9,9.3,9.5,10.1,10.2,9.4,8.7,8.3]};
+const MOT=[["Dúvida sobre o progresso",1308,9.8],["Depósito / pagamento",1071,6.1],["Negociação com credor",797,4.2],["Pedido de cancelamento",523,38.5],["Documentação",411,2.9],["Outro",249,3.5]];
+const BCB=[["2021-01",2,5.3562,4.56,0.25],["2021-02",2,5.4165,5.2,0.86],["2021-03",2.75,5.6461,6.1,0.93],["2021-04",2.75,5.5621,6.76,0.31],["2021-05",3.5,5.2911,8.06,0.83],["2021-06",4.25,5.0319,8.35,0.53],["2021-07",4.25,5.1567,8.99,0.96],["2021-08",5.25,5.2517,9.68,0.87],["2021-09",6.25,5.2797,10.25,1.16],["2021-10",7.75,5.54,10.67,1.25],["2021-11",7.75,5.5569,10.74,0.95],["2021-12",9.25,5.6514,10.06,0.73],["2022-01",9.25,5.5341,10.38,0.54],["2022-02",10.75,5.1966,10.54,1.01],["2022-03",11.75,4.9684,11.3,1.62],["2022-04",11.75,4.758,12.13,1.06],["2022-05",12.75,4.955,11.73,0.47],["2022-06",13.25,5.0492,11.89,0.67],["2022-07",13.25,5.3681,10.07,-0.68],["2022-08",13.75,5.1433,8.73,-0.36],["2022-09",13.75,5.237,7.17,-0.29],["2022-10",13.75,5.2503,6.47,0.59],["2022-11",13.75,5.2746,5.9,0.41],["2022-12",13.75,5.2424,5.79,0.62],["2023-01",13.75,5.2007,5.77,0.53],["2023-02",13.75,5.1717,5.6,0.84],["2023-03",13.75,5.2115,4.65,0.71],["2023-04",13.75,5.0197,4.18,0.61],["2023-05",13.75,4.9828,3.94,0.23],["2023-06",13.75,4.8516,3.16,-0.08],["2023-07",13.75,4.8008,3.99,0.12],["2023-08",13.25,4.9035,4.61,0.23],["2023-09",12.75,4.937,5.19,0.26],["2023-10",12.75,5.0648,4.82,0.24],["2023-11",12.25,4.8983,4.68,0.28],["2023-12",11.75,4.8972,4.62,0.56],["2024-01",11.75,4.9144,4.51,0.42],["2024-02",11.25,4.9644,4.5,0.83],["2024-03",10.75,4.9801,3.93,0.16],["2024-04",10.75,5.1291,3.69,0.38],["2024-05",10.5,5.133,3.93,0.46],["2024-06",10.5,5.389,4.23,0.21],["2024-07",10.5,5.542,4.5,0.38],["2024-08",10.5,5.5526,4.24,-0.02],["2024-09",10.75,5.5416,4.42,0.44],["2024-10",10.75,5.6241,4.76,0.56],["2024-11",11.25,5.8071,4.87,0.39],["2024-12",12.25,6.097,4.83,0.52],["2025-01",13.25,6.0218,4.56,0.16],["2025-02",13.25,5.7656,5.06,1.31],["2025-03",14.25,5.7468,5.48,0.56],["2025-04",14.25,5.7837,5.53,0.43],["2025-05",14.75,5.6674,5.32,0.26],["2025-06",15,5.5471,5.35,0.24],["2025-07",15,5.5285,5.23,0.26],["2025-08",15,5.4469,5.13,-0.11],["2025-09",15,5.3674,5.17,0.48],["2025-10",15,5.3855,4.68,0.09],["2025-11",15,5.3409,4.46,0.18],["2025-12",15,5.4531,4.26,0.33],["2026-01",15,5.338,4.44,0.33],["2026-02",15,5.2006,3.81,0.7],["2026-03",14.75,5.2316,4.14,0.88],["2026-04",14.5,5.0331,4.39,0.67],["2026-05",14.5,4.9837,4.72,0.58],["2026-06",14.25,5.1276,4.64,0.16],["2026-07",14.25,5.1139,4.44,0.07],["2026-08",14,5.1532,4.22,-0.32],["2026-09",13.75,5.1447,4.58,0.82],["2026-10",13.75,5.1294,4.63,0.14],["2026-11",13.75,5.6645,4.82,0.36],["2026-12",13.75,5.6996,null,null]];
+
+{
+const $=id=>document.getElementById(id);
+const grp=s=>s.replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+const pt=(n,d)=>{if(d==null)d=Number.isInteger(n)?0:1;const s=n.toFixed(d).split('.');return grp(s[0])+(s[1]?','+s[1]:'')};
+const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+
+const bars=(id,rows,unit,max,dec)=>{const m=max||Math.max(...rows.map(r=>r[1]));$(id).innerHTML=rows.map(([l,v,c])=>`<div class="row"><span class="lab">${l}</span><div class="tr"><div class="f ${c||''}" style="width:${v/m*100}%"></div></div><span class="v">${pt(v,dec)}${unit}</span></div>`).join('')};
+// columns: rows [label, value, labelText, cls, value2]
+const cols=(id,rows,max)=>{const m=max||Math.max(...rows.map(r=>r[1]+(r[4]||0)));$(id).innerHTML=rows.map(r=>`<div><em>${r[2]}</em>${r[4]?`<i class="b2" style="height:${r[4]/m*100}%"></i>`:''}<i class="${r[3]||''}" style="height:${r[1]/m*100}%"></i></div>`).join('');$(id+'X').innerHTML=rows.map(r=>`<span>${r[0]}</span>`).join('')};
+
+// line chart drawn at its width
+const charts=[];
+const line=(id,o)=>{charts.push([id,o])};
+const NS='http://www.w3.org/2000/svg';
+const draw=()=>{for(const [id,o] of charts){const s=$(id);if(!s)continue;const W=s.clientWidth,H=s.clientHeight;if(!W)continue;
+const L=o.left??40,R=o.right??64,T=12,B=26,w=W-L-R,h=H-T-B,n=o.x.length;
+const all=o.series.flatMap(x=>x.v.filter(v=>v!=null));const lo=o.min??Math.min(...all),hi=o.max??Math.max(...all);
+const X=i=>L+(o.xs?o.xs[i]:i/(n-1))*w,Y=v=>T+h-(v-lo)/(hi-lo)*h;
+let g='';
+for(const t of o.ticks){g+=`<line x1="${L}" x2="${L+w}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end">${o.fy?o.fy(t):t}</text>`}
+const step=o.every||1;for(let i=0;i<n;i+=step){g+=`<text x="${X(i)}" y="${T+h+18}" text-anchor="middle">${o.x[i]}</text>`}
+if(o.mark!=null)g+=`<line x1="${X(o.mark)}" x2="${X(o.mark)}" y1="${T}" y2="${T+h}" stroke="var(--mute)" stroke-dasharray="4 4"/><text x="${X(o.mark)+6}" y="${T+12}">${o.markLabel||''}</text>`;
+for(const sr of o.series){let d='';sr.v.forEach((v,i)=>{if(v==null)return;d+=(d?'L':'M')+X(i).toFixed(1)+','+Y(v).toFixed(1)});
+g+=`<path d="${d}" fill="none" stroke="${sr.c}" stroke-width="${sr.w||2}" ${sr.dash?'stroke-dasharray="5 4"':''} stroke-linejoin="round" stroke-linecap="round"/>`;
+let li=sr.v.length-1;while(sr.v[li]==null)li--;
+if(sr.dots)sr.v.forEach((v,i)=>{if(v!=null)g+=`<circle cx="${X(i)}" cy="${Y(v)}" r="3.5" fill="${sr.c}"/>`});
+if(!o.noEnd)g+=`<circle cx="${X(li)}" cy="${Y(sr.v[li])}" r="4" fill="${sr.c}"/><text class="lbl" x="${X(li)+8}" y="${Y(sr.v[li])+4+(sr.dy||0)}">${sr.n?sr.n+' ':''}${o.fv?o.fv(sr.v[li]):sr.v[li]}</text>`}
+if(o.extra)g+=o.extra(X,Y);
+s.innerHTML=g}};
+const ro=new ResizeObserver(draw);
+
+$('tech').innerHTML=['Claude Code','Claude','Gemini / NotebookLM','Cursor','TypeScript / JavaScript','Next.js / React','Prisma ORM','SQL','Python (pandas, NumPy)','Google Colab','d3.js / Recharts','Linux / SSH','Docker','Nginx','GitHub','Cloudflare','Excel avançado','Google Sheets','ERPs (Sankhya, Jiva, Ganso, Gil)'].map(t=>`<span>${t}</span>`).join('');
+
+// 1 Café
+$('cafeKpi').innerHTML=[['9 039 kg','Saldo de café cru · ≈ 150,7 sacas'],['1 596 kg','Torrado a empacotar · ≈ 26,6 sacas'],['11 565 kg','Stock de produto acabado · ≈ 192,7 sacas',1],['7 591 kg','Torrado no período · ≈ 126,5 sacas'],['4 827 kg','Produzido (empacotado) · ≈ 80,4 sacas']].map(([b,s,h])=>`<div class="kpi ${h?'hi':''}"><b>${b}</b><span>${s}</span></div>`).join('');
+const torra=[['jun',19,14173,10544,3509,11097],['jul',17,15638,12380,3259,12122],['ago',15,15560,11925,3634,12087],['set',15,15468,11912,3557,11991],['out',16,15491,12226,3265,12012],['nov',15,15554,11971,3583,11872],['dez*',7,7591,5859,1732,5739]];
+const perda=r=>(1-r[5]/r[2])*100;
+$('torra').innerHTML=torra.map(r=>`<tr><td>${r[0]}</td>${r.slice(1,6).map(v=>`<td>${pt(v)}</td>`).join('')}<td>${pt(perda(r),1)}%</td></tr>`).join('');
+cols('perda',torra.map(r=>[r[0],perda(r),pt(perda(r),1)+'%',perda(r)>24?'hi':'']),30);
+cols('cru',torra.map(r=>[r[0],r[3]/1000,pt(r[2]/1000,1),'',r[4]/1000]),17);
+
+// 2 Uditrânsito
+const udF=[36.0,46.8,46.7,57.0,68.9,69.1,84.7,66.1,74.7,55.9,63.0];
+cols('udFat',udF.map((v,i)=>[MES[i],v,pt(v,1),i===6?'hi':'']),90);
+const udE=[372,344,476,353,307,309,368,298,336,257,271];
+cols('udEx',udE.map((v,i)=>[MES[i],v,String(v),i===2?'hi':'']),500);
+bars('exames',[['Renovação',1138,'hi'],['Exame inicial',720],['Exame inicial (reexame)',364],['Inclusão remunerada',249],['Adição de categoria',182],['Renovação (reexame)',171],['Inclusão remunerada (reexame)',90],['Mudança de categoria',72],['Outros',66]],'');
+const udD=[['Impostos',145643.47],['Despesas fixas',88793.99],['Departamento pessoal',55139.94],['Despesas variáveis',11755.53],['Despesas financeiras',2401.89],['Sócios',1070]];const udT=udD.reduce((s,r)=>s+r[1],0);
+bars('udDesp',udD.map((r,i)=>[r[0],r[1]/udT*100,i===0?'hi':'']),'%',null,1);
+
+// 3 Uai Sô
+bars('desp',[['Despesas variáveis',34.6,'hi'],['Retirada de sócios',20.1],['Pessoal',14.5],['Insumos',12.2],['Despesas financeiras',10.6],['Despesas fixas',7.1],['Investimento e impostos',0.8]],'%');
+bars('insumos',[['Outros insumos',59.1],['Queijo',20.6,'hi'],['Fécula',16.8,'hi'],['Ovo',3.4]],'%');
+
+// 4 Hotel
+{const T=[['Suíte Master',9,10,890],['Suíte Luxo',16,20,580],['Ap. Standard',36,50,320],['Ap. Económico',28,40,190]];const tot=T.reduce((s,t)=>s+t[1]*t[3],0);
+$('hTipo').innerHTML=T.map(([n,o,q,d])=>`<tr><td>${n}</td><td>${o} de ${q}</td><td>${pt(o/q*100,0)}%</td><td>R$ ${pt(d)}</td><td>R$ ${pt(o*d)}</td><td>${pt(o*d/tot*100,1)}%</td></tr>`).join('')+`<tr><td><b>Hotel</b></td><td><b>89 de 120</b></td><td><b>74,2%</b></td><td><b>R$ 383,48</b></td><td><b>R$ ${pt(tot)}</b></td><td><b>100%</b></td></tr>`;}
+cols('h7',[['Sex',96,'96','hi'],['Sáb',90,'90'],['Dom',84,'84'],['Seg',71,'71'],['Ter',69,'69'],['Qua',73,'73'],['Qui',76,'76']],100);
+{const D=['05/11 qui','06/11 sex','07/11 sáb','08/11 dom','09/11 seg','10/11 ter','11/11 qua','12/11 qui','13/11 sex','14/11 sáb','15/11 dom'];
+const M=[['Suíte Master',10,[5,5,7,8,8,8,5,5,8,7,7]],['Suíte Luxo',20,[15,13,14,11,13,14,15,15,14,12,14]],['Ap. Standard',50,[36,35,35,37,37,33,35,31,36,30,35]],['Ap. Económico',40,[22,26,27,26,24,27,30,25,27,32,31]]];
+const H=[65,66,69,68,68,68,71,63,71,68,73];
+$('hMapH').innerHTML='<th>Tipo</th>'+D.map(d=>`<th>${d.replace(' ','<br>')}</th>`).join('');
+const cell=(txt,p)=>`<td style="background:color-mix(in srgb,var(--y) ${Math.round(Math.max(0,p-45)*1.6)}%,transparent)">${txt}</td>`;
+$('hMap').innerHTML=M.map(([n,q,v])=>`<tr><td>${n}</td>${v.map(x=>cell(x+'/'+q,x/q*100)).join('')}</tr>`).join('')+`<tr><td><b>Hotel</b></td>${H.map(p=>cell('<b>'+p+'%</b>',p)).join('')}</tr>`;}
+bars('setor',[['Hospedagem',634818,62],['Restaurante e bar',184302,18],['Eventos',102390,10],['Spa e lazer',61434,6],['Outros',40956,4]].map(([n,v,p],i)=>[n+'<br><small class="mute">R$ '+pt(v)+'</small>',p,i?'':'hi']),'%');
+bars('hDesp',[['Folha de pagamento',30,'hi'],['Fornecedores (alimentação)',18,'hi'],['Energia e água',12],['Manutenção',10],['Marketing',8],['Impostos e taxas',8],['Amenities e enxoval',7],['Outros',7]],'%');
+
+// 5 Serviço ao cliente
+const MX=CS.mes.map(m=>MES[+m.slice(5)-1]);
+$('csKpi').innerHTML=[['4,2%','Taxa de desistência mensal · −2,6 p.p. face ao pico de agosto',1],['72,5%','Resolução ao 1.º contacto · +12,2 p.p. face a setembro'],['84,3%','Clientes satisfeitos (CSAT) · +10,4 p.p. face a setembro'],['34','NPS · +19 pontos face a setembro'],['92,2%','Taxa de cobrança · +7,1 p.p. face a setembro'],['54 014 €','Valor vencido em aberto · −48% face a setembro']].map(([b,s,h])=>`<div class="kpi ${h?'hi':''}"><b>${b}</b><span>${s}</span></div>`).join('');
+line('lnDes',{x:MX,every:1,min:0,max:8,ticks:[0,2,4,6,8],fv:v=>pt(v,1)+'%',mark:9,markLabel:'alerta de risco',series:[{v:CS.desist,c:'var(--bar)',dots:1}],
+ extra:(X,Y)=>`<text class="lbl" x="${X(7)}" y="${Y(6.8)-10}" text-anchor="middle">6,8%</text>`});
+cols('cont',CS.contactos.map((v,i)=>[MX[i],v,(v/1000).toFixed(1).replace('.',',')+'k',i===8?'hi':'']));
+line('lnQual',{x:MX,min:50,max:100,ticks:[50,60,70,80,90,100],right:96,fv:v=>pt(v,1)+'%',series:[{n:'SLA',v:CS.sla,c:'var(--teal)',dy:-6},{n:'CSAT',v:CS.csat,c:'var(--yd)',dy:4},{n:'1.º contacto',v:CS.fcr,c:'var(--bar)'}]});
+line('lnAberto',{x:MX,min:0,max:200,ticks:[0,50,100,150,200],right:96,fv:v=>pt(v,0)+'k',series:[{n:'A vencer',v:CS.aven.map(v=>v/1000),c:'var(--bar)'},{n:'Vencido',v:CS.venc.map(v=>v/1000),c:'var(--red)'}]});
+cols('rec',CS.receita.map((v,i)=>[MX[i],v/1000,pt(CS.cob[i],1)+'%',CS.cob[i]<88?'hi':'']));
+cols('liq',CS.liq.map((v,i)=>[MX[i],v,String(v),i===11?'hi':'']));
+bars('motivos',MOT.map(r=>[r[0],r[2],r[2]>20?'bad':r[0].startsWith('Dúvida')?'hi':'']).sort((a,b)=>b[1]-a[1]),'%');
+$('canais').innerHTML=[['Telefone','1 855','8,4','71,2%','79,5%'],['WhatsApp','1 470','11,6','66,8%','82,1%'],['Email','650','22,5','54,3%','70,4%'],['Área de cliente','384','4,1','83,9%','85,0%']].map(r=>`<tr>${r.map(v=>`<td>${v}</td>`).join('')}</tr>`).join('');
+
+// 6 Economia
+const BX=BCB.map(r=>r[0]),yrs=BX.map(k=>k.endsWith('-01')?k.slice(0,4):'');
+const ix=BX.map((k,i)=>i);
+const lastI=BCB.filter(r=>r[3]!=null).slice(-1)[0];
+const jr=((1+lastI[1]/100)/(1+lastI[3]/100)-1)*100;
+const dolMax=BCB.reduce((a,b)=>b[2]>a[2]?b:a);
+$('bcbKpi').innerHTML=[[pt(BCB.at(-1)[1],2)+'%','Selic em dezembro de 2026'],[pt(lastI[3],2)+'%','IPCA em 12 meses (novembro de 2026)'],[pt(jr,1)+'%','Juro real ex-post · Selic acima da inflação',1],['R$ '+pt(BCB.at(-1)[2],2),'Dólar, média de dezembro (pico: R$ '+pt(dolMax[2],2)+' em '+MES[+dolMax[0].slice(5)-1]+'/'+dolMax[0].slice(0,4)+')']].map(([b,s,h])=>`<div class="kpi ${h?'hi':''}"><b>${b}</b><span>${s}</span></div>`).join('');
+const xYear={x:BX.map(k=>k.endsWith('-01')?"'"+k.slice(2,4):''),every:1};
+line('lnSelic',{...xYear,min:0,max:16,ticks:[0,4,8,12,16],fv:v=>pt(v,2)+'%',right:58,series:[{v:BCB.map(r=>r[1]),c:'var(--bar)'}]});
+line('lnIpca',{...xYear,min:0,max:14,ticks:[0,3.5,7,10.5,14],fy:t=>pt(t,1),fv:v=>pt(v,2)+'%',right:58,series:[{v:BCB.map(r=>r[3]),c:'var(--red)'}],extra:(X,Y)=>`<line x1="${X(0)}" x2="${X(BCB.length-1)}" y1="${Y(3)}" y2="${Y(3)}" stroke="var(--grn)" stroke-dasharray="4 4"/><text x="${X(1)}" y="${Y(3)-6}">meta 3%</text>`});
+line('lnDol',{...xYear,min:4.5,max:6.5,ticks:[4.5,5,5.5,6,6.5],fy:t=>pt(t,1),fv:v=>'R$ '+pt(v,2),right:72,series:[{v:BCB.map(r=>r[2]),c:'var(--teal)'}]});
+
+$('sim').innerHTML=[['Taxa de pobreza',6.70,0.94,'%',2],['Índice de Gini',0.4301,0.4205,'',4],['Índice de Theil',0.3237,0.3099,'',4],['Atkinson (ε = 0,5)',0.1492,0.1404,'',4]].map(([l,a,b,u,d])=>{const m=Math.max(a,b),g=v=>v.toFixed(d).replace('.',',')+u;return `<div style="margin-bottom:16px"><h4>${l}</h4><div class="row" style="grid-template-columns:minmax(0,4.5em) minmax(0,1fr) 4.6em;margin-bottom:4px"><span class="lab">Antes</span><div class="tr"><div class="f" style="width:${a/m*100}%"></div></div><span class="v">${g(a)}</span></div><div class="row" style="grid-template-columns:minmax(0,4.5em) minmax(0,1fr) 4.6em"><span class="lab">Depois</span><div class="tr"><div class="f hi" style="width:${b/m*100}%"></div></div><span class="v">${g(b)}</span></div></div>`}).join('');
+
+// Lorenz curve recomputed in the browser (seeded)
+let seed=42;const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return (seed+.5)/4294967296};
+const N=10000,inc=[];for(let i=0;i<N;i+=2){const u=rnd(),v=rnd(),r=Math.sqrt(-2*Math.log(u));inc.push(Math.exp(7.6+0.8*r*Math.cos(2*Math.PI*v)),Math.exp(7.6+0.8*r*Math.sin(2*Math.PI*v)))}
+const lor=a=>{const s=[...a].sort((x,y)=>x-y),tot=s.reduce((p,q)=>p+q,0);const out=[0];for(let k=1;k<=20;k++){const e=Math.round(k*N/20);let sum=0;for(let i=0;i<e;i++)sum+=s[i];out.push(sum/tot*100)}return out};
+const pre=lor(inc),pos=lor(inc.map(v=>v<600?v+300:v));
+const lx=Array.from({length:21},(_,i)=>i*5);
+line('lnLorenz',{x:lx.map(v=>v%20===0?v+'%':''),xs:lx.map(v=>v/100),min:0,max:100,ticks:[0,25,50,75,100],fy:t=>t+'%',right:16,noEnd:1,series:[{v:lx,c:'var(--mute)',dash:1,w:1.5},{v:pre,c:'var(--bar)',w:2.5},{v:pos,c:'var(--yd)',dash:1}]});
+
+ro.observe(document.body);draw();
+
+// 7 Checklist demo
+{const D=[["seg","Musculação · inferiores (quadríceps e glúteos)",["Aquecimento 10 min","Musculação inferiores","Alongamento"]],["ter","Musculação · superiores + 30 min de aeróbico",["Costas e peito","Braços e abdómen","30 min de aeróbico"]],["qua","Descanso ativo",["Caminhada leve 30–40 min","Alongamento"]],["qui","Musculação · inferiores (posteriores e panturrilhas)",["Aquecimento 10 min","Musculação inferiores","Alongamento"]],["sex","Musculação · superiores + 30 min de aeróbico",["Ombros e braços","Core","30 min de aeróbico"]],["sáb","Aeróbico isolado 30–40 min",["Elíptico, bicicleta ou corrida leve"]],["dom","Descanso total",["Recuperação física e mental"]]];
+const REF=["Pequeno-almoço","Almoço","Lanche","Jantar"];const META=2500,KEY="pf-checklist-demo";
+let st;try{st=JSON.parse(localStorage.getItem(KEY))}catch{}if(!st||!st.c)st={c:{},a:{},d:(new Date().getDay()+6)%7};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+const items=i=>[...D[i][2],...REF.map(r=>r+" conforme o plano")];
+const pct=i=>{const it=items(i);return it.filter((_,k)=>st.c[i+"-"+k]).length/it.length};
+$("dias").innerHTML=D.map((x,k)=>`<button type="button" role="tab" data-k="${k}">${x[0]}</button>`).join("");
+const ren=()=>{const i=st.d;$("dias").querySelectorAll("button").forEach((b,k)=>b.setAttribute("aria-selected",k===i));
+$("diaT").textContent=D[i][1];
+$("itens").innerHTML=items(i).map((t,k)=>{const on=!!st.c[i+"-"+k];return `<label class="it ${on?"ok":""}"><input type="checkbox" id="ck${i}-${k}" data-k="${k}" ${on?"checked":""}><span>${t}</span></label>`}).join("");
+prog();};
+const prog=()=>{const i=st.d,pd=Math.round(pct(i)*100),ps=Math.round(D.reduce((s,_,k)=>s+pct(k),0)/7*100);
+$("pDia").textContent=pd+"%";$("bDia").style.width=pd+"%";$("pSem").textContent=ps+"%";$("bSem").style.width=ps+"%";
+const a=st.a[i]||0;$("agua").textContent=(a/1000).toFixed(2).replace(".",",")+" L";};
+$("dias").addEventListener("click",e=>{const b=e.target.closest("button");if(b){st.d=+b.dataset.k;save();ren()}});
+$("itens").addEventListener("change",e=>{st.c[st.d+"-"+e.target.dataset.k]=e.target.checked;save();e.target.closest(".it").classList.toggle("ok",e.target.checked);prog()});
+$("aMais").addEventListener("click",()=>{st.a[st.d]=Math.min(3500,(st.a[st.d]||0)+250);save();prog()});
+$("aMenos").addEventListener("click",()=>{st.a[st.d]=Math.max(0,(st.a[st.d]||0)-250);save();prog()});
+$("zerar").addEventListener("click",()=>{st={c:{},a:{},d:st.d};save();ren()});
+ren();}
+
+document.querySelectorAll('.copy[data-c]').forEach(b=>b.addEventListener('click',async()=>{const t=b.textContent;try{await navigator.clipboard.writeText($(b.dataset.c).textContent);b.textContent='Copiado'}catch{b.textContent='Selecione e copie'}setTimeout(()=>b.textContent=t,2000)}));
+}
+</script>
+</body>
+</html>
